@@ -208,6 +208,24 @@ UnminedCustomMarkers = {
             text: "",
             type: "raidedBastion",
         }),
+        point({
+            x: -302,
+            z: -183,
+            text: "",
+            type: "raidedBastion",
+        }),
+        point({
+            x: -343,
+            z: 158,
+            text: "",
+            type: "raidedBastion",
+        }),
+        point({
+            x: 373,
+            z: 312,
+            text: "",
+            type: "raidedBastion",
+        }),
         // do not delete the following two closing brackets
     ]
 }
