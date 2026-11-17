@@ -605,6 +605,12 @@ UnminedCustomMarkers = {
             text: "",
             type: 'ancientCity',
         }),
+        point({
+            x: -6660,
+            z: 11025,
+            text: "DFT Ospedalshytta",
+            type: 'other',
+        }),
         // do not delete the following two closing brackets
     ]
 }
