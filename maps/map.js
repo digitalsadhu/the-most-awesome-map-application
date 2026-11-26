@@ -34,7 +34,7 @@ for (const [markerType, { image, name }] of markerTypes) {
     option.dataset.value = markerType;
     option.innerHTML = `
                     <label>
-                        <img height="24px" width="16px" src="/${image}" alt="">
+                        <img height="24px" width="16px" src="${image}" alt="">
                         <input type="checkbox" value="${markerType}" class="visually-hidden">
                         <span class="label">${label}</span>
                     </label>
@@ -56,7 +56,7 @@ for (const marker of UnminedMapProperties.markers) {
   const poiButton = document.createElement("button");
   poiButton.type = "button";
   poiButton.innerHTML = `
-                <img height="24px" width="16px" src="/${PINS[marker.type]?.image || "other.png"}" alt="">
+                <img height="24px" width="16px" src="${PINS[marker.type]?.image || "other.png"}" alt="">
                 <span>${label}</span>
             `;
   poiButton.addEventListener("click", () => {
