@@ -6,8 +6,8 @@ uNmINeD does not overwrite this file during map generation.
 const PINS = {
     farm: { image: 'farm.png', name: "Farm" },
     netherice: { image: 'netherice-stop.png', name: "NICE stop" },
-    other: { image: 'other.png', name: "Miscellaneous" },
-    raidedBastion: {image: 'raided_bastion.png', name: "Raided Bastion"},
+    // other: { image: 'other.png', name: "Miscellaneous" },
+    raidedBastion: {image: 'nether/raided_bastion.png', name: "Raided Bastion"},
 
 }
 
