@@ -200,3 +200,23 @@ document.getElementById("clear-filter").addEventListener("click", () => {
   unmined.markersLayer = unmined.createMarkersLayer(markers);
   unmined.olMap.addLayer(unmined.markersLayer);
 });
+
+const queryParams = new URL(window.location).searchParams();
+const xParam = queryParams.get("x");
+const zParam = queryParams.get("z");
+if (xParam && zParam) {
+  unmined.center([Number.parseInt(xParam), Number.parseInt(zParam)]);
+}
+const zoomParam = queryParams.get("zoom");
+if (zoomParam) {
+  unmined.olMap.getView().setZoom(Number.parseInt(zoomParam));
+}
+
+const isEmbedded = queryParams.get("embed");
+if (isEmbedded) {
+  // hide any controls other than zoom and coords
+  markerFilterPopoverTrigger.hidden = true;
+  document.querySelector('button[popovertarget="poi-search"]').hidden = true;
+  document.querySelector('button[popovertarget="poi-search"]').hidden = true;
+  document.querySelector('button[popovertarget="dimensions-nav"]').hidden = true;
+}
