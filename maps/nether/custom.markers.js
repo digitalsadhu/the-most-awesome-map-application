@@ -7,7 +7,7 @@ const PINS = {
     farm: { image: 'farm.png', name: "Farm" },
     netherice: { image: 'netherice-stop.png', name: "NICE stop" },
     // other: { image: 'other.png', name: "Miscellaneous" },
-    raidedBastion: {image: 'nether/raided_bastion.png', name: "Raided Bastion"},
+    raidedBastion: {image: 'raided_bastion.png', name: "Raided Bastion"},
 
 }
 
