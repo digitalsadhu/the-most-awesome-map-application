@@ -214,9 +214,10 @@ if (zoomParam) {
 
 const isEmbedded = queryParams.get("embed");
 if (isEmbedded) {
-  // hide any controls other than zoom and coords
-  markerFilterPopoverTrigger.hidden = true;
-  document.querySelector('button[popovertarget="poi-search"]').hidden = true;
-  document.querySelector('button[popovertarget="poi-search"]').hidden = true;
-  document.querySelector('button[popovertarget="dimensions-nav"]').hidden = true;
+  // add a CSS hook to do some layout tweaks for embedded maps
+  document.body.classList.add("embedded");
+
+  // hide the grid and scale bar which can become a bit cluttered in a small embed
+  unmined.toggleGrid();
+  unmined.toggleScaleBar();
 }
