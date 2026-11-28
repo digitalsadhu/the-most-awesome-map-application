@@ -1,9 +1,17 @@
+const isEmbedded = queryParams.get("embed");
+
 if (UnminedCustomMarkers && UnminedCustomMarkers.isEnabled && UnminedCustomMarkers.markers) {
   UnminedMapProperties.markers = UnminedMapProperties.markers.concat(UnminedCustomMarkers.markers);
 }
 
 if (UnminedPlayers && UnminedPlayers.length > 0) {
   UnminedMapProperties.playerMarkers = Unmined.createPlayerMarkers(UnminedPlayers);
+}
+
+if (isEmbedded) {
+  UnminedMapProperties.enableGrid = false;
+  UnminedMapProperties.showGrid = false;
+  UnminedMapProperties.showScaleBar = false;
 }
 
 const mapElement = document.getElementById('map');
@@ -212,20 +220,11 @@ if (zoomParam) {
   unmined.olMap.getView().setZoom(Number.parseInt(zoomParam));
 }
 
-const isEmbedded = queryParams.get("embed");
+
 if (isEmbedded) {
   // add a CSS hook to do some layout tweaks for embedded maps
   document.body.classList.add("embedded");
 
   // prefill the cursor coordinates with the center value
   document.querySelector('.ol-mouse-position').innerText = `${xParam}, ${zParam}`;
-
-  try {
-    // hide the grid and scale bar which can become a bit cluttered in a small embed
-    unmined.olMap.removeLayer(unmined.gridLayer)
-    unmined.olMap.removeControl(unmined.#scaleLine); // this isn't actually a JS class, so it's not private
-  } catch (e) {
-    // just in case they're already removed
-    console.log(e);
-  }
 }
