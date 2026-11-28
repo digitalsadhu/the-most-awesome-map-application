@@ -1,3 +1,4 @@
+const queryParams = new URL(window.location).searchParams;
 const isEmbedded = queryParams.get("embed");
 
 if (UnminedCustomMarkers && UnminedCustomMarkers.isEnabled && UnminedCustomMarkers.markers) {
@@ -209,7 +210,6 @@ document.getElementById("clear-filter").addEventListener("click", () => {
   unmined.olMap.addLayer(unmined.markersLayer);
 });
 
-const queryParams = new URL(window.location).searchParams;
 const xParam = queryParams.get("x");
 const zParam = queryParams.get("z");
 if (xParam && zParam) {
