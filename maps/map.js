@@ -220,4 +220,7 @@ if (isEmbedded) {
   // hide the grid and scale bar which can become a bit cluttered in a small embed
   unmined.toggleGrid();
   unmined.toggleScaleBar();
+
+  // prefill the cursor coordinates with the center value
+  document.querySelector('.ol-mouse-position').innerText = `${xParam}, ${zParam}`;
 }
