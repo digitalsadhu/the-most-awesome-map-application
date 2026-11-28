@@ -217,10 +217,15 @@ if (isEmbedded) {
   // add a CSS hook to do some layout tweaks for embedded maps
   document.body.classList.add("embedded");
 
-  // hide the grid and scale bar which can become a bit cluttered in a small embed
-  unmined.toggleGrid();
-  unmined.toggleScaleBar();
-
   // prefill the cursor coordinates with the center value
   document.querySelector('.ol-mouse-position').innerText = `${xParam}, ${zParam}`;
+
+  try {
+    // hide the grid and scale bar which can become a bit cluttered in a small embed
+    unmined.olMap.removeLayer(unmined.gridLayer)
+    unmined.olMap.removeControl(unmined.#scaleLine); // this isn't actually a JS class, so it's not private
+  } catch (e) {
+    // just in case they're already removed
+    console.log(e);
+  }
 }
