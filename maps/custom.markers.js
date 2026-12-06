@@ -353,7 +353,7 @@ UnminedCustomMarkers = {
         point({
             x: -2744,
             z: 9621,
-            text: "Deep Down Diamonds",
+            text: "Lost Ruins",
             type: 'netherice',
         }),
         point({
