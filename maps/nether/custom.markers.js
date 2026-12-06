@@ -49,7 +49,7 @@ UnminedCustomMarkers = {
         point({
             x: -21,
             z: 1174,
-            text: "Geode",
+            text: "Ayqantiphen",
             type: 'netherice',
         }),
         point({
