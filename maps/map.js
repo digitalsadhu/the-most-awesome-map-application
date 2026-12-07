@@ -22,15 +22,18 @@ let unmined = new Unmined(mapElement, UnminedMapProperties, UnminedRegions);
 let zoomControls = document.querySelector('.ol-zoom');
 if (zoomControls) {
   zoomControls.remove();
-  document.getElementById('zoom-controls-container').appendChild(zoomControls);
-  document.querySelector('.ol-zoom-in').innerHTML = `
-                <span class="visually-hidden">Zoom in</span>
-                <img src="/icons/plus.svg" alt="plus">
-            `;
-  document.querySelector('.ol-zoom-out').innerHTML = `
-                <span class="visually-hidden">Zoom out</span>
-                <img height="16px" width="16px" src="/icons/minus.svg" alt="minus">
-            `;
+
+  if (!isEmbedded) {
+    document.getElementById('zoom-controls-container').appendChild(zoomControls);
+    document.querySelector('.ol-zoom-in').innerHTML = `
+                  <span class="visually-hidden">Zoom in</span>
+                  <img src="/icons/plus.svg" alt="plus">
+              `;
+    document.querySelector('.ol-zoom-out').innerHTML = `
+                  <span class="visually-hidden">Zoom out</span>
+                  <img height="16px" width="16px" src="/icons/minus.svg" alt="minus">
+              `;
+  }
 }
 
 // populate the two marker type filters with options
