@@ -437,6 +437,6 @@ body:has(#poi-search:popover-open) #poi-search button:hover {
   background-color: var(--interactive-hover-background);
 }
 
-.embedded .map-controls li:not(#zoom-controls-container) {
+.embedded .map-controls li {
   display: none;
 }
