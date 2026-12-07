@@ -226,6 +226,12 @@ UnminedCustomMarkers = {
             text: "",
             type: "raidedBastion",
         }),
+        point({
+            x: 723,
+            z: -323,
+            text: "Far Away",
+            type: 'netherice',
+        }),
         // do not delete the following two closing brackets
     ]
 }
