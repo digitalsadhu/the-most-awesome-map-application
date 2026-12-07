@@ -504,12 +504,6 @@ UnminedCustomMarkers = {
             type: 'base',
         }),
         point({
-            x: 6058,
-            z: 2006,
-            text: "Blaze\nFarm",
-            type: 'netherice',
-        }),
-        point({
             x: 190,
             z: -161,
             text: "The End Observatory",
