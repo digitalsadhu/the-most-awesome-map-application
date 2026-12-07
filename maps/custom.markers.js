@@ -623,6 +623,18 @@ UnminedCustomMarkers = {
             text: "",
             type: "trialChamber",
         }),
+        point({
+            x: 6076,
+            z: -2308,
+            text: "Mining desert",
+            type: 'other',
+        }),
+        point({
+            x: 6000,
+            z: -2000,
+            text: "Mining mesa",
+            type: 'other',
+        }),
         // do not delete the following two closing brackets
     ]
 }
