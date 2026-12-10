@@ -617,6 +617,12 @@ UnminedCustomMarkers = {
             text: "",
             type: 'ancientCity',
         }),
+         point({
+            x: -7954,
+            z: -3775,
+            text: "",
+            type: 'ancientCity',
+        }),
         point({
             x: -1068,
             z: 8335,
