@@ -648,6 +648,12 @@ UnminedCustomMarkers = {
             type: "trialChamber",
         }),
         point({
+            x: 2736,
+            z: -2991,
+            text: "",
+            type: "trialChamber",
+        }),
+        point({
             x: 6076,
             z: -2308,
             text: "Mining desert",
