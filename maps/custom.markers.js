@@ -275,7 +275,7 @@ UnminedCustomMarkers = {
         point({
             x: -285,
             z: 92,
-            text: "Most\nAwesome\nTown",
+            text: "Most\nAwesome\nVillage",
             type: 'village',
         }),
         point({
@@ -676,6 +676,18 @@ UnminedCustomMarkers = {
             z: 10984,
             text: "",
             type: "trialChamber",
+        }),
+        point({
+            x: -344,
+            z: 91,
+            text: "Casa Nostrillo",
+            type: "farm",
+        }),
+        point({
+            x: 339,
+            z: 647,
+            text: "Endville",
+            type: "Village",
         }),
         // do not delete the following two closing brackets
     ]
