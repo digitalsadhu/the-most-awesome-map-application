@@ -671,6 +671,12 @@ UnminedCustomMarkers = {
             text: "Far Away",
             type: 'netherice',
         }),
+        point({
+            x: -6557,
+            z: 10984,
+            text: "",
+            type: "trialChamber",
+        }),
         // do not delete the following two closing brackets
     ]
 }
