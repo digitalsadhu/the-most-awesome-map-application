@@ -689,6 +689,12 @@ UnminedCustomMarkers = {
             text: "Endville",
             type: "Village",
         }),
+        point({
+            x: -829,
+            z: 1059,
+            text: "S.S. Seagrass",
+            type: "farm",
+        }),
         // do not delete the following two closing brackets
     ]
 }
