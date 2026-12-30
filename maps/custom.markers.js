@@ -695,6 +695,12 @@ UnminedCustomMarkers = {
             text: "S.S. Seagrass",
             type: "farm",
         }),
+        point({
+            x: 2267,
+            z: 5257,
+            text: "Myceliapagos",
+            type: 'netherice',
+        }),
         // do not delete the following two closing brackets
     ]
 }
